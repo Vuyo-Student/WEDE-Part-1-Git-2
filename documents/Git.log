@@ -1,0 +1,78 @@
+2026-04-20 13:26:42.831 [info] [main] Log level: Info
+2026-04-20 13:26:42.832 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2026-04-20 13:26:43.110 [info] [main] Using git "2.53.0.windows.3" from "C:\Program Files\Git\cmd\git.exe"
+2026-04-20 13:26:43.111 [info] [Model][doInitialScan] Initial repository scan started
+2026-04-20 13:26:43.452 [info] > git rev-parse --show-toplevel [323ms]
+2026-04-20 13:26:43.946 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [424ms]
+2026-04-20 13:26:43.963 [info] [Model][openRepository] Opened repository (path): c:\Users\Student\Desktop\lorenzo the barber website
+2026-04-20 13:26:43.963 [info] [Model][openRepository] Opened repository (real path): c:\Users\Student\Desktop\lorenzo the barber website
+2026-04-20 13:26:43.964 [info] [Model][openRepository] Opened repository (kind): repository
+2026-04-20 13:26:43.986 [info] [Git][getRemotes] No remotes found in the git config file
+2026-04-20 13:26:44.119 [info] > git config --get commit.template [140ms]
+2026-04-20 13:26:44.121 [info] > git rev-parse --show-toplevel [138ms]
+2026-04-20 13:26:44.152 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [140ms]
+2026-04-20 13:26:44.152 [warning] [Git][getBranch] No such branch: main
+2026-04-20 13:26:44.234 [info] > git rev-parse --show-toplevel [105ms]
+2026-04-20 13:26:44.350 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [140ms]
+2026-04-20 13:26:44.351 [info] > git status -z -uall [149ms]
+2026-04-20 13:26:44.386 [info] [Git][getRemotes] No remotes found in the git config file
+2026-04-20 13:26:44.405 [info] > git rev-parse --show-toplevel [167ms]
+2026-04-20 13:26:44.709 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [324ms]
+2026-04-20 13:26:44.709 [warning] [Git][getBranch] No such branch: main
+2026-04-20 13:26:44.710 [info] > git config --get commit.template [333ms]
+2026-04-20 13:26:44.755 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [392ms]
+2026-04-20 13:26:44.756 [warning] [Git][getBranch] No such branch: main
+2026-04-20 13:26:44.757 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2026-04-20 13:26:44.862 [info] > git rev-parse --show-toplevel [448ms]
+2026-04-20 13:26:44.865 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-04-20 13:26:44.974 [info] > git check-ignore -v -z --stdin [363ms]
+2026-04-20 13:26:44.990 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [266ms]
+2026-04-20 13:26:45.036 [info] > git status -z -uall [322ms]
+2026-04-20 13:26:45.869 [info] > git show --textconv :find us.html [502ms]
+2026-04-20 13:26:45.930 [info] > git show --textconv :documents/book now.html [552ms]
+2026-04-20 13:26:45.933 [info] > git show --textconv :gallery.html [562ms]
+2026-04-20 13:26:45.948 [info] > git show --textconv :documents/gallery.html [560ms]
+2026-04-20 13:26:46.047 [info] > git show --textconv :documents/find us.html [663ms]
+2026-04-20 13:26:46.047 [info] > git show --textconv :documents/index.html [648ms]
+2026-04-20 13:26:46.103 [info] > git ls-files --stage -- documents/gallery.html [600ms]
+2026-04-20 13:26:46.111 [info] > git show --textconv :documents/service.html [666ms]
+2026-04-20 13:26:46.111 [info] > git show --textconv :documents/home.html [717ms]
+2026-04-20 13:26:46.174 [info] > git ls-files --stage -- documents/book now.html [683ms]
+2026-04-20 13:26:46.184 [info] > git ls-files --stage -- documents/home.html [675ms]
+2026-04-20 13:26:46.227 [info] > git show --textconv :images/img.jpg 3.jpg [759ms]
+2026-04-20 13:26:46.227 [info] > git ls-files --stage -- find us.html [747ms]
+2026-04-20 13:26:46.233 [info] > git ls-files --stage -- gallery.html [746ms]
+2026-04-20 13:26:46.238 [info] > git show --textconv :images/img.jp4.jpg [788ms]
+2026-04-20 13:26:46.240 [info] > git ls-files --stage -- images/img.jpg [651ms]
+2026-04-20 13:26:46.246 [info] > git ls-files --stage -- documents/find us.html [748ms]
+2026-04-20 13:26:46.302 [info] > git ls-files --stage -- images/img.jpg 2.jpg [707ms]
+2026-04-20 13:26:46.308 [info] > git ls-files --stage -- documents/index.html [743ms]
+2026-04-20 13:26:46.315 [info] > git show --textconv :images/img.jpg 5.jpg [840ms]
+2026-04-20 13:26:46.318 [info] > git ls-files --stage -- images/img.jpg 5.jpg [710ms]
+2026-04-20 13:26:46.327 [info] > git ls-files --stage -- images/img.jpg 3.jpg [725ms]
+2026-04-20 13:26:46.368 [info] > git show --textconv :documents/our story.html [962ms]
+2026-04-20 13:26:46.369 [info] > git show --textconv :images/img.jpg 2.jpg [907ms]
+2026-04-20 13:26:46.370 [info] > git ls-files --stage -- documents/our story.html [799ms]
+2026-04-20 13:26:46.378 [info] > git ls-files --stage -- documents/service.html [801ms]
+2026-04-20 13:26:46.445 [info] > git ls-files --stage -- images/img.jp4.jpg [862ms]
+2026-04-20 13:26:46.503 [info] > git show --textconv :images/img.jpg [1046ms]
+2026-04-20 13:26:46.695 [info] > git cat-file -s b231044195f3ff00b4d935112f206f3f2010c90e [500ms]
+2026-04-20 13:26:46.700 [info] > git cat-file -s 79ae9bf23be14fa950baae7d8f5e227caaa8fc82 [591ms]
+2026-04-20 13:26:46.988 [info] > git cat-file -s 7cdf83655ab01361cd0a408570cfe6e26fe0e7df [488ms]
+2026-04-20 13:26:46.989 [info] > git cat-file -s 6eacb51f2f622b7577564fd94abe8aefcc5890c0 [601ms]
+2026-04-20 13:26:46.989 [info] > git cat-file -s e2741a92093d3a8a1b7925a21d85be98b2b04ee7 [612ms]
+2026-04-20 13:26:46.990 [info] > git cat-file -s b5e176a581a33f94fef0e8517d5ed4a0582cb691 [626ms]
+2026-04-20 13:26:46.991 [info] > git cat-file -s 0919c87358ee7fa6ddb185a58b7c458d178d6303 [745ms]
+2026-04-20 13:26:46.991 [info] > git cat-file -s 2c1271b1b676f1071b571c4e040ff63519931a9b [665ms]
+2026-04-20 13:26:46.994 [info] > git cat-file -s b420f403e3a9dc22a688afdb603ac95593f505cc [687ms]
+2026-04-20 13:26:46.995 [info] > git cat-file -s bb05254804477fa925fb9c586047934210fb5666 [756ms]
+2026-04-20 13:26:46.995 [info] > git cat-file -s e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 [744ms]
+2026-04-20 13:26:46.996 [info] > git cat-file -s 880851e764ca56be2b2b66149733b76455acb825 [681ms]
+2026-04-20 13:26:46.996 [info] > git cat-file -s e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 [813ms]
+2026-04-20 13:26:46.997 [info] > git cat-file -s e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 [765ms]
+2026-04-20 13:27:33.606 [info] > git ls-files --stage -- gallery.html [122ms]
+2026-04-20 13:27:33.610 [info] > git ls-files --stage -- find us.html [132ms]
+2026-04-20 13:27:33.637 [info] > git ls-files --stage -- documents/book now.html [148ms]
+2026-04-20 13:27:33.708 [info] > git cat-file -s bb05254804477fa925fb9c586047934210fb5666 [98ms]
+2026-04-20 13:27:33.713 [info] > git cat-file -s e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 [100ms]
+2026-04-20 13:27:33.742 [info] > git cat-file -s e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 [102ms]
